@@ -34,7 +34,7 @@ La version de test est disponible :
 
 ## Contact
 
-voltkeep.game@gmail.com
+Retours, bugs et nouveautés sur [le Discord des testeurs](https://discord.gg/WxRFYdMRnx), ou à voltkeep.game@gmail.com.
 
 ---
 

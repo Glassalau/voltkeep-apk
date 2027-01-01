@@ -22,7 +22,7 @@ Sans publicité, sans achat en argent réel. En français et en anglais.
 
 ## Installer
 
-La première version n'est pas encore publiée. Elle apparaîtra ici :
+La version de test est disponible :
 [télécharger la dernière version](https://github.com/Glassalau/voltkeep-apk/releases/latest).
 
 1. Il faut un téléphone Android 64 bits et une connexion Internet.
@@ -38,4 +38,4 @@ voltkeep.game@gmail.com
 
 ---
 
-*English: Android test builds of Voltkeep, a tower-defense city builder. The first build is not published yet.*
+*English: Android test builds of Voltkeep, a tower-defense city builder.*

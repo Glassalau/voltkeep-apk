@@ -1,0 +1,32 @@
+[
+ {
+  "file": "entete.png"
+ },
+ {
+  "content": "@everyone\n**Voltkeep 0.2.1 : la première mise à jour est là, grâce à vos retours !**\n📱 Télécharger (Android) :\nhttps://github.com/Glassalau/voltkeep-apk/releases/latest/download/voltkeep.apk\nInstallez-la **par-dessus** la version actuelle, **sans désinstaller** : désinstaller efface votre partie."
+ },
+ {
+  "file": "titre-nouveautes.png"
+ },
+ {
+  "content": "• Choisissez votre pseudo : le jeu vous le propose en ville après votre premier siège gagné (ou au prochain lancement si c'est déjà fait)"
+ },
+ {
+  "file": "titre-ameliorations.png"
+ },
+ {
+  "content": "• Quand un bâtiment est terminé, le jeu dit ce qu'il a changé et quoi faire ensuite\n• Le tutoriel et les lettres des héros disent plus clairement quoi toucher"
+ },
+ {
+  "file": "titre-corrections.png"
+ },
+ {
+  "content": "• Les listes défilent au doigt\n• En siège, toucher un ennemi déplace votre héros. Appui long sur l'ennemi pour voir sa fiche"
+ },
+ {
+  "file": "titre-vos-retours.png"
+ },
+ {
+  "content": "• Un bug, une idée, un truc pénible : le bouton dans <#1586087619996033206>\nGlassalau"
+ }
+]
